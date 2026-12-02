@@ -47,26 +47,26 @@
 		"test": "vitest run"
 	},
 	"devDependencies": {
-		"@cloudflare/vite-plugin": "^1.66.0",
-		"@kitschpatrol/chagent": "^0.5.0",
-		"@kitschpatrol/shared-config": "^8.14.0",
+		"@cloudflare/vite-plugin": "^1.70.2",
+		"@kitschpatrol/chagent": "^0.8.0",
+		"@kitschpatrol/shared-config": "^8.15.0",
 		"@types/node": "~24.13.6",
 		"bumpp": "^12.3.0",
 		"happy-dom": "^21.0.4",
 		"lit": "^3.3.3",
-		"modern-web-guidance": "^1.0.1",
-		"poptab": "^1.2.2",
+		"modern-web-guidance": "^1.0.3",
+		"poptab": "^1.2.3",
 		"shx": "^0.4.0",
 		"tsx": "^4.23.15",
 		"typescript": "~6.0.3",
-		"vite": "^8.3.5",
-		"vitest": "^5.0.5",
-		"wrangler": "^4.156.0"
+		"vite": "^8.4.0",
+		"vitest": "^5.1.2",
+		"wrangler": "^4.169.1"
 	},
 	"peerDependencies": {
 		"lit": "^3.0.0"
 	},
-	"packageManager": "pnpm@12.23.0",
+	"packageManager": "pnpm@12.25.1",
 	"devEngines": {
 		"runtime": {
 			"name": "node",

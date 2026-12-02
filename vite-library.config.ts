@@ -31,7 +31,6 @@ function tscDtsPlugin(): Plugin {
 				}
 			},
 			order: 'post',
-			sequential: true,
 		},
 		name: 'tsc-dts',
 	}
