@@ -5,11 +5,14 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
+Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschpatrol/chagent).
+
+## [1.0.4] - 2026-12-02
 
 ### Documentation
 
 - Add development and deployment instructions covering setup, build/test/lint commands, HTTP previews, and Wrangler authentication.
+- Update the README’s MIT license badge URL.
 
 ### Maintenance
 
@@ -21,6 +24,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Configure pnpm-managed shared-config skills for contributor setup.
 - Rename the repository cleanup command to `clean-deep` and remove its `.claude` exclusion.
 - Archive an additional snapshot of the legacy site with separate JavaScript and CSS assets.
+- Run Chagent during `pnpm release` to draft changelog entries and include them in the release commit.
+- Install the `modern-web-guidance` contributor skill through pnpm.
+- Update Vite to 8.4 alongside the Cloudflare Vite plugin and Wrangler, and remove a deprecated Rolldown hook option from the library’s declaration build.
+- Migrate the benchmark scaffold to Vitest 5’s test-scoped benchmark API.
+- Enable remark’s default repository link validation and use shared-config defaults for changelog lint exclusions and Knip’s Chagent exemption.
+- Remove the `sharp` install-script approval and allow ESLint 10 as a peer dependency of `eslint-plugin-jsx-a11y` in pnpm.
 
 ## [1.0.3] - 2026-05-17
 
@@ -74,8 +83,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Set up library/site builds, declaration generation, component tests, linting, cross-platform CI, and Cloudflare deployment with version metadata.
 
-[Unreleased]: https://github.com/kitschpatrol/cad-nauseam/compare/v1.0.3...HEAD
 [1.0.0]: https://github.com/kitschpatrol/cad-nauseam/releases/tag/v1.0.0
 [1.0.1]: https://github.com/kitschpatrol/cad-nauseam/compare/v1.0.0...v1.0.1
 [1.0.2]: https://github.com/kitschpatrol/cad-nauseam/compare/v1.0.1...v1.0.2
 [1.0.3]: https://github.com/kitschpatrol/cad-nauseam/compare/v1.0.2...v1.0.3
+[1.0.4]: https://github.com/kitschpatrol/cad-nauseam/compare/v1.0.3...v1.0.4
