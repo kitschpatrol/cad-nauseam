@@ -35,9 +35,9 @@ function externalIcon() {
  *
  * Events dispatched by the element:
  *
- * - `cad-rule-change` — `CustomEvent<{ rule: number }>` fired whenever the active
- *   rule number changes (UI toggle, number input, property assignment, or hash
- *   navigation).
+ * - `cad-rule-change` — `CustomEvent<{ rule: number }>` fired whenever the
+ *   active rule number changes (UI toggle, number input, property assignment,
+ *   or hash navigation).
  * - `cad-running-change` — `CustomEvent<{ running: boolean }>` fired when the
  *   play/pause state flips.
  */

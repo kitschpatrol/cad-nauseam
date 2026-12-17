@@ -29,31 +29,6 @@ Functionally, it's identical to the original, it just runs slightly faster.
 
 The original 2010 source code is preserved in this repository in the `/archive` folder.
 
-## Development
-
-```sh
-pnpm install
-pnpm dev
-```
-
-Open `http://localhost:5173/cad-nauseam`. Local development and previews use HTTP
-without certificates.
-
-| Command        | Purpose                                                                     |
-| -------------- | --------------------------------------------------------------------------- |
-| `pnpm build`   | Build the library and declarations to `dist/`, and the site to `site/`.     |
-| `pnpm preview` | Build and open a Cloudflare preview at `http://localhost:4173/cad-nauseam`. |
-| `pnpm lint`    | Check types, code, formatting, and documentation.                           |
-| `pnpm fix`     | Apply automatic fixes.                                                      |
-| `pnpm test`    | Run component tests.                                                        |
-| `pnpm release` | Bump the version, commit, tag, push, build, and deploy.                     |
-
-[`vite.config.ts`](vite.config.ts) configures the site and Cloudflare. The build
-writes `site/version.json` and generates Wrangler's deployment configuration for
-<https://frontiernerds.com/cad-nauseam>. The library build is configured separately
-in [`vite-library.config.ts`](vite-library.config.ts).
-Authenticate before releasing with `pnpm exec wrangler login`.
-
 <!-- license -->
 
 ## License

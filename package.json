@@ -37,36 +37,36 @@
 		"src"
 	],
 	"scripts": {
-		"build": "vite build --config vite-library.config.ts && vite build && tsx ./scripts/version.ts > ./site/version.json",
+		"build": "tsdown && vite build",
 		"clean-deep": "shx rm -f pnpm-lock.yaml && git clean -fdX",
 		"dev": "poptab && vite",
 		"fix": "ksc fix",
 		"lint": "ksc lint",
 		"preview": "pnpm build && poptab && vite preview",
-		"release": "bumpp --commit 'Release: %s' --all --execute 'chagent' && pnpm build && wrangler deploy",
+		"release": "bumpp --commit 'Release: %s' --all --execute 'chagent' && pnpm build && cf deploy --prebuilt",
 		"test": "vitest run"
 	},
 	"devDependencies": {
-		"@cloudflare/vite-plugin": "^1.70.2",
-		"@kitschpatrol/chagent": "^0.8.0",
+		"@cloudflare/vite-plugin": "^2.2.3",
+		"@kitschpatrol/chagent": "^0.11.0",
 		"@kitschpatrol/shared-config": "^8.15.0",
 		"@types/node": "~24.13.6",
 		"bumpp": "^12.3.0",
+		"cf": "^1.4.0",
 		"happy-dom": "^21.0.4",
 		"lit": "^3.3.3",
-		"modern-web-guidance": "^1.0.3",
-		"poptab": "^1.2.3",
+		"modern-web-guidance": "^1.0.5",
+		"poptab": "^1.2.4",
 		"shx": "^0.4.0",
-		"tsx": "^4.23.15",
+		"tsdown": "^0.23.13",
 		"typescript": "~6.0.3",
-		"vite": "^8.4.0",
-		"vitest": "^5.1.2",
-		"wrangler": "^4.169.1"
+		"vite": "^8.4.6",
+		"vitest": "^5.1.2"
 	},
 	"peerDependencies": {
 		"lit": "^3.0.0"
 	},
-	"packageManager": "pnpm@12.25.1",
+	"packageManager": "pnpm@12.31.0",
 	"devEngines": {
 		"runtime": {
 			"name": "node",

@@ -1,6 +1,8 @@
 {
 	"extends": "@kitschpatrol/typescript-config",
 	"compilerOptions": {
+		// Lit's reactive property decorators require accessor-backed fields
+		// rather than `[[Define]]` class field semantics.
 		"useDefineForClassFields": false,
 		// Lit's publishing guideline: use legacy experimental decorators for
 		// compatibility with the widest toolchain. Vite 8 / oxc currently
@@ -11,6 +13,5 @@
 		// experimentalDecorators.
 		"erasableSyntaxOnly": false
 	},
-	"include": ["**/**.*"],
-	"exclude": ["**/dist/", "**/bin/", "site", "archive"]
+	"exclude": ["**/dist/", "**/bin/", "archive"]
 }

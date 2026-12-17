@@ -1,6 +1,7 @@
 /* eslint-disable unicorn/no-null */
 /* eslint-disable ts/no-restricted-types */
 
+import type { Plugin } from 'vite'
 import { execFile } from 'node:child_process'
 import { readFile } from 'node:fs/promises'
 import { dirname, join } from 'node:path'
@@ -85,14 +86,27 @@ async function getPackageInfo(): Promise<PackageInfo> {
 	}
 }
 
-const packageInfo = await getPackageInfo()
-const prerelease = parsePrerelease(packageInfo.version)
+/** Vite plugin that adds a `version.json` describing the build to the output. */
+export function versionPlugin(): Plugin {
+	return {
+		apply: 'build',
+		async generateBundle() {
+			const packageInfo = await getPackageInfo()
 
-const versionJson = {
-	date: new Date().toISOString(),
-	deployment: prerelease.length === 0 ? 'main' : 'preview',
-	git: await getGitInfo(),
-	package: packageInfo,
+			const versionInfo = {
+				date: new Date().toISOString(),
+				deployment: parsePrerelease(packageInfo.version).length === 0 ? 'main' : 'preview',
+				git: await getGitInfo(),
+				package: packageInfo,
+			}
+
+			// eslint-disable-next-line unicorn/no-this-outside-of-class -- Vite provides `emitFile` on the plugin context.
+			this.emitFile({
+				fileName: 'version.json',
+				source: JSON.stringify(versionInfo, undefined, 2),
+				type: 'asset',
+			})
+		},
+		name: 'version',
+	}
 }
-
-console.log(JSON.stringify(versionJson, undefined, 2))
