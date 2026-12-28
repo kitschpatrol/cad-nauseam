@@ -7,6 +7,24 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschpatrol/chagent).
 
+## [1.0.5] - 2026-12-28
+
+### Documentation
+
+- Remove the README’s development and deployment instructions, including local preview URLs, pnpm commands, and Wrangler authentication guidance.
+
+### Maintenance
+
+- Replace the custom Vite and TypeScript library build with `tsdown`, retaining ES2021 output, type declarations, and source maps.
+- Upgrade to Cloudflare Vite plugin 2, move Worker settings to `cloudflare.config.ts`, and advance the compatibility date to `2026-12-17`.
+- Let Cloudflare manage the site build output and generate `version.json` as a Vite build asset, removing the separate `tsx` script and dependency.
+- Replace Wrangler with `cf deploy --prebuilt` for releases and validate the prebuilt deployment in CI with `--dry-run`.
+- Consolidate Vitest’s happy-dom test configuration into `vite.config.ts` and simplify TypeScript’s file selection.
+- Upgrade to pnpm 12.31.0 and replace the peer dependency rule for `eslint-plugin-jsx-a11y` 6 with an ESLint 10 peer override.
+- Enable the `tsdown` contributor skill through pnpm and remove install-script approvals for `esbuild` and `unrs-resolver`.
+- Refresh development dependencies, including Chagent, Vite, `modern-web-guidance`, and `poptab`.
+- Update pinned GitHub Actions for Node.js setup, release notes, publishing, repository metadata sync, and dependency-update pull requests.
+
 ## [1.0.4] - 2026-12-02
 
 ### Documentation
@@ -88,3 +106,4 @@ Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschp
 [1.0.2]: https://github.com/kitschpatrol/cad-nauseam/compare/v1.0.1...v1.0.2
 [1.0.3]: https://github.com/kitschpatrol/cad-nauseam/compare/v1.0.2...v1.0.3
 [1.0.4]: https://github.com/kitschpatrol/cad-nauseam/compare/v1.0.3...v1.0.4
+[1.0.5]: https://github.com/kitschpatrol/cad-nauseam/compare/v1.0.4...v1.0.5
