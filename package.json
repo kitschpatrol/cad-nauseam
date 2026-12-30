@@ -49,7 +49,7 @@
 	"devDependencies": {
 		"@cloudflare/vite-plugin": "^2.2.3",
 		"@kitschpatrol/chagent": "^0.11.0",
-		"@kitschpatrol/shared-config": "^8.15.0",
+		"@kitschpatrol/shared-config": "^8.16.0",
 		"@kitschpatrol/unplugin-mtow": "^1.0.0",
 		"@types/node": "~24.13.6",
 		"bumpp": "^12.3.0",
