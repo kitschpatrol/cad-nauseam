@@ -1,7 +1,7 @@
 import { cloudflare } from '@cloudflare/vite-plugin'
+import metascope from 'unplugin-metascope/vite'
 import { defineConfig } from 'vitest/config'
 import { base } from './cloudflare.config.ts'
-import { versionPlugin } from './scripts/vite-plugin-version.ts'
 
 export default defineConfig({
 	base,
@@ -9,7 +9,7 @@ export default defineConfig({
 		sourcemap: true,
 		target: 'es2021',
 	},
-	plugins: [cloudflare(), versionPlugin()],
+	plugins: [cloudflare(), metascope()],
 	server: {
 		open: process.env.CI === undefined,
 	},

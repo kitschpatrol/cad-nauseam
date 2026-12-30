@@ -227,6 +227,9 @@ importers:
       typescript:
         specifier: ~6.0.3
         version: 6.0.3
+      unplugin-metascope:
+        specifier: ^1.0.0
+        version: 1.0.0(rolldown@1.6.0)(supports-color@10.2.2)(vite@8.4.6(@types/node@24.13.6)(jiti@2.7.0)(yaml@2.9.1))
       vite:
         specifier: ^8.4.6
         version: 8.4.6(@types/node@24.13.6)(jiti@2.7.0)(yaml@2.9.1)
@@ -2168,6 +2171,9 @@ packages:
   '@types/node@20.19.43':
     resolution: {integrity: sha512-6oYBAi5ikg4Pl+kGsoYtawUMBT2zZMCvPNF7pVLnHZfd1zf38DRiWn/gT01RYCdUqkv7Fhr+C9ot4/tb+2sVvA==}
 
+  '@types/node@22.12.0':
+    resolution: {integrity: sha512-Fll2FZ1riMjNmlmJOdAyY5pUbkftXslB5DgEzlIuNaiWhXd00FhWxVC/r4yV/4wBb9JfImTu+jiSvXTkJ7F/gA==}
+
   '@types/node@24.13.6':
     resolution: {integrity: sha512-SGrw/h3KPFshy3OE6ZL53LMBG5vGQQ8/gIpiqz/kRZhPJ7HgwCEs8LBuNtWLa8dvGZVpSF7+Bf+c11HUrCb/yg==}
 
@@ -3505,6 +3511,9 @@ packages:
   fast-string-width@3.0.2:
     resolution: {integrity: sha512-gX8LrtNEI5hq8DVUfRQMbr5lpaS4nMIWV+7XEbXk2b8kiQIizgnlr12B4dA3ZEx3308ze0O4Q1R+cHts8kyUJg==}
 
+  fast-wrap-ansi@0.2.2:
+    resolution: {integrity: sha512-7F2Fl+TjRSenLqlU3UjSH0iyqopqoZIu7eZVpEirP2g1GtWa2G/ecEmBdgz31+Mxr+ELclgg6sokpSFIQiZ02Q==}
+
   fast-wrap-ansi@0.2.4:
     resolution: {integrity: sha512-JOeD2reFcbgF7Qz7OXH6wZ+BQUGGJYvMBjYl6wGJHhAe2sLahOawXXMYdoV37pGZnjp/RY5d5XFijOgO20CWMw==}
 
@@ -3657,8 +3666,14 @@ packages:
   git-up@8.1.2:
     resolution: {integrity: sha512-yx6ljzC+A6T+thY2Q7JEMCj+gAn3e8do1qlF4dbufLdUzCsjb/18rVLQ4dxD2Mjus+nnOX3/TAMOqfafo8rwYg==}
 
+  git-up@9.0.0:
+    resolution: {integrity: sha512-fWZCHJLfTUT27z8R3Sz4eBiD91oIqHjUIRdH4I+Rl7SyN6Wt3r2Q2SvUQVsueLwjJFBe47J5u0ndnYqYtl/VxQ==}
+
   git-url-parse@16.1.1:
     resolution: {integrity: sha512-LsklVS3TuMUSNSIpD71rU2tSNo7fOf9SDp6QJzUoN8R3KZZH/nVFn7q5kZIY7g0URpFIy4WcxluCc2Y0x2k38A==}
+
+  git-url-parse@17.0.1:
+    resolution: {integrity: sha512-URB/y9ncLSu65Bl+TjGEmtMKXs2QZtPa6czGF6NteyKyKnDzNFftlzdd1wO2JIkoMPTwRe5bHr0sU4A//igTRg==}
 
   github-slugger@2.0.0:
     resolution: {integrity: sha512-IaOQ9puYtjrkq7Y0Ygl9KDZnrf/aiUJYUpVf89y8kyaxbRG7Y1SrX/jaumrv81vc61+kiMempujsM3Yw7w5qcw==}
@@ -4282,6 +4297,15 @@ packages:
       electron:
         optional: true
 
+  lognow@0.9.1:
+    resolution: {integrity: sha512-2rbq7439uA02qsyPyTG/gLzs25tASSq7dAyVC2CebqJNqXJOIyfgWENiV6JYWuSU4EPtyq4HSEw5oaOhUqnrQw==}
+    engines: {node: ^22.12.0 || ^24.0.0 || >=26.0.0}
+    peerDependencies:
+      electron: '>=39.8.10'
+    peerDependenciesMeta:
+      electron:
+        optional: true
+
   longest-streak@3.1.0:
     resolution: {integrity: sha512-9Ri+o0JYgehTaVBBDoMqIl8GXtbWg711O3srftcHhZ0dqnETqLaoIK0x17fUw9rFSlK/0NlsKe0Ahhyl5pXE2g==}
 
@@ -4393,6 +4417,11 @@ packages:
 
   metascope@0.13.11:
     resolution: {integrity: sha512-PFOv9J0MW7zdE2GIeX/OY8GzGXroDkK0irdU6xWqDJNi3l/v6KOZj+/OLz5WObyOtIoxC06yX/uLRxGfBOv8ow==}
+    engines: {node: ^24.16.0 || >=26.3.0}
+    hasBin: true
+
+  metascope@0.15.1:
+    resolution: {integrity: sha512-0vf2D+SGZFhNQjHR4E95zOTd9BpJGtLE1dwQhfZV+zg8JZFYEsyV6o14/9mZHW6F8LUAWinb6yjt6TQLWc0RLQ==}
     engines: {node: ^24.16.0 || >=26.3.0}
     hasBin: true
 
@@ -4776,6 +4805,10 @@ packages:
   parse-statements@1.0.11:
     resolution: {integrity: sha512-HlsyYdMBnbPQ9Jr/VgJ1YF4scnldvJpJxCVx6KgqPL4dxppsWrJHCIIxQXMJrqGnsRkNPATbeMJ8Yxu7JMsYcA==}
 
+  parse-url@11.2.2:
+    resolution: {integrity: sha512-TvI5yJtUFdNqWUB1hPLhsMdlIyYLSot7nEMQ//QmK/1p/D8I5kQt57DTSdJL30eKUgzdAsNVma9Z4WxtwySbZw==}
+    engines: {node: '>=14.13.0'}
+
   parse-url@9.2.0:
     resolution: {integrity: sha512-bCgsFI+GeGWPAvAiUv63ZorMeif3/U0zaXABGJbOWt5OH2KCaPHF6S+0ok4aqM9RuIPGyZdx9tR9l13PsW4AYQ==}
     engines: {node: '>=14.13.0'}
@@ -4846,6 +4879,10 @@ packages:
 
   plist@5.2.2:
     resolution: {integrity: sha512-RbXXDtOw7DlOUi2yDP0b9TBF67AV1LHDp6uR6hCLxJ08WI4TKCt7PqcFNKtOWNG9t3la1CEZ6cn0GMcnYXFBaA==}
+    engines: {node: '>=18'}
+
+  plist@6.0.2:
+    resolution: {integrity: sha512-aKZHkFibXSf4PM8QD33bb9yTkGGnQR90J1qxpnBwENJDrBH0AuD7S0BUk97Dwxles9V8El94exx0mG4pRxCxmA==}
     engines: {node: '>=18'}
 
   plur@7.0.0:
@@ -5851,6 +5888,9 @@ packages:
   unconfig@7.5.0:
     resolution: {integrity: sha512-oi8Qy2JV4D3UQ0PsopR28CzdQ3S/5A1zwsUwp/rosSbfhJ5z7b90bIyTwi/F7hCLD4SGcZVjDzd4XoUQcEanvA==}
 
+  undici-types@6.20.0:
+    resolution: {integrity: sha512-Ny6QZ2Nju20vw1SRHe3d9jVu6gJ+4e3+MMpqu7pqE5HT6WsTSlce++GQmK5UXS8mzV8DSYHrQH+Xrf2jVcuKNg==}
+
   undici-types@6.21.0:
     resolution: {integrity: sha512-iwDZqg0QAGrg9Rav5H4n0M64c3mkR59cJ6wQp+7C4nI0gsmExaedaYLNO44eT4AtBBwjbTiGPMlt2Md0T9H9JQ==}
 
@@ -5917,6 +5957,81 @@ packages:
   universalify@2.0.1:
     resolution: {integrity: sha512-gptHNQghINnc/vTGIk0SOFGFNXw7JVrlRUtConJRlvaw6DuX0wO5Jeko9sWrMBhh+PsYAZ7oXAiOnf/UKogyiw==}
     engines: {node: '>= 10.0.0'}
+
+  unplugin-metascope@1.0.0:
+    resolution: {integrity: sha512-xHJMASesE9veTyXHYYi1P2YjCs4l/oW+PlK5rx+yoI+xOP/9qAUBsxv7VY4niD0lvLpfm4ncROMtiBA51gu7Sg==}
+    engines: {node: ^24.16.0 || >=26.3.0}
+    peerDependencies:
+      '@farmfe/core': '>=1'
+      '@nuxt/kit': ^3.3.0 || ^4
+      '@nuxt/schema': ^3.3.0 || ^4
+      '@rsbuild/core': ^1.0.1 || ^2
+      '@rspack/core': ^1 || ^2
+      astro: ^4 || ^5 || ^6 || ^7
+      esbuild: '*'
+      rolldown: ^1
+      rollup: ^4.1 || ^5
+      vite: '>=3'
+      webpack: ^5
+    peerDependenciesMeta:
+      '@farmfe/core':
+        optional: true
+      '@nuxt/kit':
+        optional: true
+      '@nuxt/schema':
+        optional: true
+      '@rsbuild/core':
+        optional: true
+      '@rspack/core':
+        optional: true
+      astro:
+        optional: true
+      esbuild:
+        optional: true
+      rolldown:
+        optional: true
+      rollup:
+        optional: true
+      vite:
+        optional: true
+      webpack:
+        optional: true
+
+  unplugin@3.8.0:
+    resolution: {integrity: sha512-41GuRch/ihay31XndI1aSC1hvZm8a2JcqlWrC+YJjwIDSbnjALsSlii0uKJ9p0SIUjrlz1yZkZMaZ3dyiId3tg==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    peerDependencies:
+      '@farmfe/core': '*'
+      '@rsbuild/core': '*'
+      '@rspack/core': '*'
+      bun-types-no-globals: '*'
+      esbuild: '*'
+      rolldown: '*'
+      rollup: '*'
+      unloader: '*'
+      vite: '*'
+      webpack: '*'
+    peerDependenciesMeta:
+      '@farmfe/core':
+        optional: true
+      '@rsbuild/core':
+        optional: true
+      '@rspack/core':
+        optional: true
+      bun-types-no-globals:
+        optional: true
+      esbuild:
+        optional: true
+      rolldown:
+        optional: true
+      rollup:
+        optional: true
+      unloader:
+        optional: true
+      vite:
+        optional: true
+      webpack:
+        optional: true
 
   unrs-resolver@1.13.0:
     resolution: {integrity: sha512-mcPQo9Vm6kXd84d/WqMiYBi2CcA57QHBX/ev5PoUEb8b2oQzUvJ6xYsfseQblnCncgnVmCZGWiFwK7KkS5JZJA==}
@@ -6095,6 +6210,9 @@ packages:
 
   web-tree-sitter@0.27.3:
     resolution: {integrity: sha512-SBd9kag4k16bwomKQ/vMEEAZGsgJkIGaDErvOrCPgRM9W1pPe5C3YOnmQnvEWovAEGEVccm+qgdt3rWkD8Q0pA==}
+
+  webpack-virtual-modules@0.6.2:
+    resolution: {integrity: sha512-66/V2i5hQanC51vBQKPH4aI8NMAcBW59FVBs+rC7eGHupMyfn34q7rZIE+ETlJ+XTevqfUhVVBgSUNSW2flEUQ==}
 
   whatwg-mimetype@3.0.0:
     resolution: {integrity: sha512-nt+N2dzIutVRxARx1nghPKGv1xHikU7HKdfafKkLNLindmPU/ch3U31NOCGGA/dmPcmb1VlofO0vnKAcsm0o/Q==}
@@ -8364,6 +8482,10 @@ snapshots:
     dependencies:
       undici-types: 6.21.0
 
+  '@types/node@22.12.0':
+    dependencies:
+      undici-types: 6.20.0
+
   '@types/node@24.13.6':
     dependencies:
       undici-types: 7.18.2
@@ -9918,6 +10040,10 @@ snapshots:
     dependencies:
       fast-string-truncated-width: 3.0.3
 
+  fast-wrap-ansi@0.2.2:
+    dependencies:
+      fast-string-width: 3.0.2
+
   fast-wrap-ansi@0.2.4:
     dependencies:
       fast-string-width: 3.0.2
@@ -10096,9 +10222,18 @@ snapshots:
       is-ssh: 1.4.2
       parse-url: 9.2.0
 
+  git-up@9.0.0:
+    dependencies:
+      is-ssh: 1.4.2
+      parse-url: 11.2.2
+
   git-url-parse@16.1.1:
     dependencies:
       git-up: 8.1.2
+
+  git-url-parse@17.0.1:
+    dependencies:
+      git-up: 9.0.0
 
   github-slugger@2.0.0: {}
 
@@ -10703,6 +10838,24 @@ snapshots:
       untildify: 6.0.0
       wrap-ansi: 10.0.2
 
+  lognow@0.9.1:
+    dependencies:
+      '@kitschpatrol/node-inspect-extracted': 3.3.6-fork.1
+      '@kitschpatrol/safe-stable-stringify': 3.0.1-fork.1
+      '@loglayer/context-manager': 2.3.0
+      '@loglayer/transport': 3.3.0
+      '@loglayer/transport-log-file-rotation': 3.3.0
+      '@types/node': 22.12.0
+      defu: 6.1.7
+      fast-wrap-ansi: 0.2.2
+      filenamify: 7.0.3
+      loglayer: 9.4.0
+      next-json: 0.5.3
+      serialize-error: 13.1.0
+      terminal-size: 4.0.1
+      tinyrainbow: 3.2.1
+      untildify: 6.0.0
+
   longest-streak@3.1.0: {}
 
   lru-cache@10.4.3: {}
@@ -11010,6 +11163,48 @@ snapshots:
       semver: 7.8.6
       smol-toml: 1.9.1
       string-ts: 2.4.0
+      tinyexec: 1.6.0
+      tinyglobby: 0.2.17
+      unified: 11.0.5
+      updates: 20.1.0
+      web-tree-sitter: 0.27.3
+      yaml: 2.9.1
+      yargs: 18.2.1
+      zod: 4.6.7
+    transitivePeerDependencies:
+      - electron
+      - supports-color
+
+  metascope@0.15.1(supports-color@10.2.2):
+    dependencies:
+      '@kitschpatrol/tokei': 2.1.0
+      '@mshibanami-org/xcode': 1.1.0(supports-color@10.2.2)
+      '@octokit/core': 7.0.8
+      '@octokit/plugin-retry': 8.1.1(@octokit/core@7.0.8)
+      '@octokit/plugin-throttling': 11.0.5(@octokit/core@7.0.8)
+      '@sindresorhus/is': 8.1.0
+      '@types/mdast': 4.0.4
+      '@types/node': 24.13.6
+      '@types/yargs': 17.0.35
+      case-police: 2.2.1
+      defu: 6.1.7
+      fast-xml-parser: 5.12.2
+      find-workspaces: 0.3.1
+      git-url-parse: 17.0.1
+      gray-matter-es: 0.2.1
+      jiti: 2.7.0
+      lognow: 0.9.1
+      package-json: 10.0.1
+      picomatch: 4.0.7
+      pkg-types: 2.4.0
+      plist: 6.0.2
+      pretty-ms: 10.0.0
+      read-pkg: 10.1.0
+      read-pyproject: 0.4.3
+      remark-parse: 11.0.0(supports-color@10.2.2)
+      semver: 7.8.6
+      smol-toml: 1.9.1
+      string-ts: 3.0.0
       tinyexec: 1.6.0
       tinyglobby: 0.2.17
       unified: 11.0.5
@@ -11636,6 +11831,10 @@ snapshots:
 
   parse-statements@1.0.11: {}
 
+  parse-url@11.2.2:
+    dependencies:
+      parse-path: 7.1.2
+
   parse-url@9.2.0:
     dependencies:
       '@types/parse-path': 7.0.3
@@ -11694,6 +11893,11 @@ snapshots:
       pathe: 2.0.3
 
   plist@5.2.2:
+    dependencies:
+      '@xmldom/xmldom': 0.9.12
+      xmlbuilder: 15.1.1
+
+  plist@6.0.2:
     dependencies:
       '@xmldom/xmldom': 0.9.12
       xmlbuilder: 15.1.1
@@ -12997,6 +13201,8 @@ snapshots:
       quansync: 1.0.0
       unconfig-core: 7.5.0
 
+  undici-types@6.20.0: {}
+
   undici-types@6.21.0: {}
 
   undici-types@7.18.2: {}
@@ -13128,6 +13334,30 @@ snapshots:
   universal-user-agent@7.0.3: {}
 
   universalify@2.0.1: {}
+
+  unplugin-metascope@1.0.0(rolldown@1.6.0)(supports-color@10.2.2)(vite@8.4.6(@types/node@24.13.6)(jiti@2.7.0)(yaml@2.9.1)):
+    dependencies:
+      '@types/node': 24.13.6
+      metascope: 0.15.1(supports-color@10.2.2)
+      unplugin: 3.8.0(rolldown@1.6.0)(vite@8.4.6(@types/node@24.13.6)(jiti@2.7.0)(yaml@2.9.1))
+    optionalDependencies:
+      rolldown: 1.6.0
+      vite: 8.4.6(@types/node@24.13.6)(jiti@2.7.0)(yaml@2.9.1)
+    transitivePeerDependencies:
+      - bun-types-no-globals
+      - electron
+      - supports-color
+      - unloader
+
+  unplugin@3.8.0(rolldown@1.6.0)(vite@8.4.6(@types/node@24.13.6)(jiti@2.7.0)(yaml@2.9.1)):
+    dependencies:
+      '@jridgewell/remapping': 2.3.5
+      '@rolldown/pluginutils': 1.1.2
+      picomatch: 4.0.7
+      webpack-virtual-modules: 0.6.2
+    optionalDependencies:
+      rolldown: 1.6.0
+      vite: 8.4.6(@types/node@24.13.6)(jiti@2.7.0)(yaml@2.9.1)
 
   unrs-resolver@1.13.0:
     dependencies:
@@ -13280,6 +13510,8 @@ snapshots:
   web-namespaces@2.0.1: {}
 
   web-tree-sitter@0.27.3: {}
+
+  webpack-virtual-modules@0.6.2: {}
 
   whatwg-mimetype@3.0.0: {}
 
