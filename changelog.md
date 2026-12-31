@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschpatrol/chagent).
 
+## [1.0.6] - 2026-12-31
+
+### Maintenance
+
+- Replace the custom Vite plugin that generates `version.json` with `unplugin-metascope`.
+- Check Vite builds against Cloudflare Workers’ paid tier limits with `@kitschpatrol/unplugin-mtow`.
+- Exempt specific versions of the Metascope and MTOW plugins, their core packages, and `lognow` from pnpm’s minimum release age check.
+- Update `@kitschpatrol/shared-config` to `^8.16.0` and remove the local TypeScript `erasableSyntaxOnly` override and Knip’s `modern-web-guidance` exception.
+- Use `git merge-base --is-ancestor` to verify that the default branch contains the tagged commit before creating a GitHub release.
+
 ## [1.0.5] - 2026-12-28
 
 ### Documentation
@@ -107,3 +117,4 @@ Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschp
 [1.0.3]: https://github.com/kitschpatrol/cad-nauseam/compare/v1.0.2...v1.0.3
 [1.0.4]: https://github.com/kitschpatrol/cad-nauseam/compare/v1.0.3...v1.0.4
 [1.0.5]: https://github.com/kitschpatrol/cad-nauseam/compare/v1.0.4...v1.0.5
+[1.0.6]: https://github.com/kitschpatrol/cad-nauseam/compare/v1.0.5...v1.0.6
